@@ -13,7 +13,7 @@ from magpylib_jax import MagpylibBadUserInput
 
 def test_Collection_basics():
     """test Collection fundamentals, test against magpylib2 fields"""
-    # Point MAGPYLIB_TESTDATA at the upstream magpylib tests/testdata directory (a trusted local checkout).
+    # MAGPYLIB_TESTDATA: upstream magpylib tests/testdata directory (trusted local checkout).
     data_path = Path(os.environ.get("MAGPYLIB_TESTDATA", "")) / "testdata_Collection.p"
     if not data_path.exists():
         pytest.skip("Reference collection testdata not available.")
